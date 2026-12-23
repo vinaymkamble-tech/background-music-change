@@ -1,6 +1,6 @@
 # background-music-change
 
-New music for the daily Bodhlu Bytes video: seven slow, soothing flute tunes over river waves, rotating by date, in a new key each week. `RIVER` in `bodhlu_music.py` sets how loud the water is.
+New music for the daily Bodhlu Bytes video: seven happy flute tunes over soft river waves, rotating by date, in a new key each week. `RIVER` in `bodhlu_music.py` sets how loud the water is.
 
 | File | What it does |
 |---|---|
