@@ -299,6 +299,7 @@ if __name__ == "__main__":
         ims = [frame(tt).resize((540, 960)) for tt in [2.5, 12.0, 20.4, 27.5]]
         c = Image.new("RGB", (2160, 960)); [c.paste(im, (i * 540, 0)) for i, im in enumerate(ims)]
         c.save(out.replace(".mp4", "_contact.png")); print(out.replace(".mp4", "_contact.png")); sys.exit()
+    init(cfg, logo)  # cut the panda once here, so the parallel workers do not all write it
     work = tempfile.mkdtemp(prefix="bodhlu_")
     parts = [os.path.join(work, f"s{i}.mp4") for i in range(len(SCENES))]
     with ProcessPoolExecutor(len(SCENES)) as ex:
